@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CarePlus Hospital</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>CarePlus Hospital</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#doctors">Doctors</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Welcome to CarePlus Hospital, where we provide high-quality, compassionate healthcare services. Our team is dedicated to ensuring your well-being.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card"><h3>Emergency Care</h3><p>24/7 emergency services with experienced staff.</p></div>
+      <div class="card"><h3>Cardiology</h3><p>Advanced heart care with modern equipment.</p></div>
+      <div class="card"><h3>Orthopedics</h3><p>Comprehensive bone and joint treatment.</p></div>
+      <div class="card"><h3>Pediatrics</h3><p>Specialized care for infants and children.</p></div>
+    </div>
+  </section>
+
+  <section id="doctors">                                                    
+    <h2>Our Doctors</h2>
+    <div class="doctor-list">
+      <div class="doctor-card">
+        <img src="images/doctor1.jpg.jpeg" alt="Dr. Sharma" />
+        <h3>Dr. Vijay Saini</h3>
+        <p>Cardiologist<br>15 Years Experience</p>
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor2.jpg.jpeg" alt="Dr. Mehta" />
+        <h3>Dr. Payal Saini</h3>
+        <p>Orthopedic Surgeon<br>12 Years Experience</p>
+      </div>
+      <div class="doctor-card">
+        <img src="images/doctor3.jpg.jpeg" alt="Dr. Singh" />
+        <h3>Dr. Sachin Saini</h3>
+        <p>Pediatrician<br>10 Years Experience</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="appointment">
+    <h2>Book an Appointment</h2>
+    <form id="appointmentForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="number" placeholder="Age" required />
+      <select required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <input type="date" required />
+      <textarea placeholder="Describe your symptoms" required></textarea>
+      <button type="submit">Book Now</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 CarePlus Hospital. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
